@@ -1,0 +1,747 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* =====================================
+   1. ESTILOS GENERALES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FAF7F2;
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #554638;
+}
+
+
+/* =====================================
+   2. BARRA SUPERIOR
+===================================== */
+
+.aviso {
+    background-color: #B89568;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   3. ENCABEZADO Y LOGOTIPO
+===================================== */
+
+header {
+    background-color: #FFFFFF;
+    min-height: 105px;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #9A7048;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    font-size: 10px;
+    color: #9B8978;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+
+/* =====================================
+   4. MENÚ DE NAVEGACIÓN
+===================================== */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #74614E;
+    font-size: 11px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C49A63;
+    border-bottom: 2px solid #C49A63;
+    padding-bottom: 5px;
+}
+
+
+/* =====================================
+   5. BANNER PRINCIPAL
+===================================== */
+
+.banner {
+    padding: 0;
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =====================================
+   6. PRESENTACIÓN
+===================================== */
+
+.presentacion {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: #FAF7F2;
+}
+
+.presentacion span {
+    color: #B18A5C;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.presentacion h2 {
+    font-family: 'Playfair Display', serif;
+    color: #795638;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.presentacion p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 14px;
+    color: #827363;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #A9855B;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 22px;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #765638;
+}
+
+
+/* =====================================
+   7. TÍTULOS DE SECCIONES
+===================================== */
+
+section {
+    padding: 55px 5%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-seccion span {
+    color: #B18A5C;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.titulo-seccion h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #795638;
+    margin: 10px 0;
+}
+
+.titulo-seccion p {
+    font-size: 13px;
+    color: #8C7B69;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   8. COLECCIONES
+===================================== */
+
+#colecciones {
+    background-color: #FFFFFF;
+}
+
+.contenedor-colecciones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.coleccion {
+    background-color: #F6F0E8;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.coleccion:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #00000015;
+}
+
+.coleccion img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.texto-coleccion {
+    text-align: center;
+    padding: 22px 15px;
+}
+
+.texto-coleccion h3 {
+    font-family: 'Playfair Display', serif;
+    color: #795638;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.texto-coleccion p {
+    color: #817363;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.texto-coleccion a {
+    color: #A47A4E;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.texto-coleccion a:hover {
+    color: #65472B;
+}
+
+
+/* =====================================
+   9. PRODUCTOS
+===================================== */
+
+#productos {
+    background-color: #F8F4EE;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.producto {
+    position: relative;
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #00000012;
+}
+
+.producto img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.producto h3 {
+    color: #795638;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin: 15px 0 8px;
+}
+
+.producto p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #877967;
+    min-height: 65px;
+}
+
+.precio {
+    color: #A47A4E;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.etiqueta {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    background-color: #A9855B;
+    color: white;
+    padding: 7px 10px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================
+   10. OFERTAS ESPECIALES
+===================================== */
+
+.seccion-oferta {
+    background-color: #EDE2D4;
+}
+
+.contenedor-oferta {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.oferta-imagen {
+    flex: 1;
+}
+
+.oferta-imagen img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.oferta-texto {
+    flex: 1;
+}
+
+.oferta-texto span {
+    font-size: 11px;
+    color: #A17B51;
+    letter-spacing: 2px;
+}
+
+.oferta-texto h2 {
+    font-family: 'Playfair Display', serif;
+    color: #795638;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.oferta-texto p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #766653;
+}
+
+.oferta-texto h3 {
+    font-size: 27px;
+    color: #A47A4E;
+    margin: 18px 0 5px;
+}
+
+
+/* =====================================
+   11. NOSOTROS
+===================================== */
+
+#nosotros {
+    background-color: #FFFFFF;
+}
+
+.contenedor-nosotros {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.nosotros-texto {
+    flex: 1;
+}
+
+.nosotros-texto h3 {
+    font-family: 'Playfair Display', serif;
+    color: #8A6544;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.nosotros-texto p {
+    color: #827363;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 14px;
+}
+
+.nosotros-imagen {
+    flex: 1;
+}
+
+.nosotros-imagen img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* =====================================
+   12. BENEFICIOS
+===================================== */
+
+.beneficios {
+    background-color: #F5EFE6;
+}
+
+.contenedor-beneficios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.beneficio {
+    text-align: center;
+    background-color: #FFFFFF;
+    padding: 30px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.beneficio:hover {
+    transform: translateY(-5px);
+}
+
+.icono {
+    color: #B18A5C;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.beneficio h3 {
+    color: #795638;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.beneficio p {
+    color: #887A69;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   13. OPINIONES DE CLIENTES
+===================================== */
+
+.opiniones {
+    background-color: #FFFFFF;
+}
+
+.contenedor-opiniones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.opinion {
+    background-color: #F8F3EC;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+
+.estrellas {
+    color: #B18A5C;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.opinion p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #7D6D5C;
+    margin-bottom: 15px;
+}
+
+.opinion h3 {
+    color: #795638;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+}
+
+/* VIDEO */
+
+.video {
+    text-align: center;
+    padding:40px;
+}
+
+.video video {
+    width: 50%;
+}
+/* =====================================
+   14. CONTACTOS
+===================================== */
+
+#contacto {
+    background-color: #EDE2D4;
+}
+
+.contacto-contenido {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.contacto-contenido span {
+    font-size: 11px;
+    color: #A17B51;
+    letter-spacing: 3px;
+}
+
+.contacto-contenido h2 {
+    font-family: 'Playfair Display', serif;
+    color: #795638;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.contacto-contenido > p {
+    color: #827363;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.datos-contacto {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.datos-contacto p {
+    color: #766653;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+
+/* =====================================
+   15. PIE DE PÁGINA
+===================================== */
+
+footer {
+    background-color: #514334;
+    color: #F7EFE5;
+}
+
+.contenedor-footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 45px 6%;
+}
+
+.columna-footer h3 {
+    font-family: 'Playfair Display', serif;
+    color: #E1C39D;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.columna-footer p {
+    font-size: 11px;
+    line-height: 2;
+    color: #E2D8CB;
+}
+
+.columna-footer a {
+    display: block;
+    text-decoration: none;
+    color: #E2D8CB;
+    font-size: 11px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.columna-footer a:hover {
+    color: #D9B887;
+    padding-left: 5px;
+}
+
+.derechos {
+    text-align: center;
+    padding: 18px;
+    border-top: 1px solid #806B55;
+    font-size: 11px;
+    color: #E2D8CB;
+}
+
+
+/* =====================================
+   16. DISEÑO PARA TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    header {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .contenedor-beneficios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor-footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   17. DISEÑO PARA CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .logo h1 {
+        font-size: 19px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .banner {
+        height: 260px;
+    }
+
+    .presentacion h2 {
+        font-size: 23px;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 22px;
+    }
+
+    .contenedor-colecciones {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-productos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .producto img {
+        height: 170px;
+    }
+
+    .producto h3 {
+        font-size: 14px;
+    }
+
+    .producto p {
+        font-size: 10px;
+    }
+
+    .contenedor-oferta {
+        flex-direction: column;
+    }
+
+    .oferta-imagen img {
+        height: 250px;
+    }
+
+    .contenedor-nosotros {
+        flex-direction: column;
+    }
+
+    .nosotros-imagen img {
+        height: 250px;
+    }
+
+    .contenedor-beneficios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor-opiniones {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+

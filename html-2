@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Galería de Navidad</title>
+
+    <!-- CONEXIÓN CSS -->
+    <link rel="stylesheet" href="estilo4.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <div class="logo">
+            <img src="img/images.png" alt="Logo IMAGEN">
+        </div>
+        <h1>CHRISTMAS GALLERY</h1>
+
+    </header>
+
+
+    <!-- BANNER -->
+    <section class="banner">
+
+        <p class="pequeno">UNA ÉPOCA LLENA DE MAGIA</p>
+
+        <h2>La belleza de la Navidad</h2>
+        <p>Descubre una colección de fotografías especiales
+            llenas de alegría, amor y espíritu navideño.</p>
+
+    </section>
+
+
+    <!-- INTRODUCCIÓN -->
+    <section class="introduccion">
+        <h2>Bienvenidos a nuestra galería</h2>
+        <p>La Navidad es una celebración de unión, esperanza
+            y felicidad. Cada fotografía representa una parte
+            de esta hermosa temporada, desde las decoraciones
+            hasta los momentos que compartimos con nuestros seres queridos.</p>
+    </section>
+
+
+    <!-- GALERÍA -->
+    <main class="galeria">
+        <div class="titulo-galeria">
+            <h2>Nuestra colección navideña</h2>
+            <p>Seis imágenes para recordar la magia de diciembre</p>
+        </div>
+
+
+        <div class="contenedor-fotos">
+
+            <!-- IMAGEN 1 -->
+            <a href="#foto1" class="tarjeta">
+                <img src="img/arbol.jpg" alt="Árbol navideño">
+
+                <div class="informacion">
+                    <h3>Árbol de Navidad</h3>
+                    <p>Tradición y alegría en cada decoración.</p>
+                </div>
+            </a>
+
+
+            <!-- IMAGEN 2 -->
+            <a href="#foto2" class="tarjeta">
+                <img src="img/decoracion.jpg" alt="Adornos navideños">
+
+                <div class="informacion">
+                    <h3>Decoración navideña</h3>
+                    <p>Detalles que iluminan nuestros hogares.</p>
+                </div>
+            </a>
+
+
+            <!-- IMAGEN 3 -->
+            <a href="#foto3" class="tarjeta">
+                <img src="img/regalo.jpg" alt="Regalos">
+
+                <div class="informacion">
+                    <h3>Regalos especiales</h3>
+                    <p>La felicidad de compartir y regalar.</p>
+                </div>
+            </a>
+
+
+            <!-- IMAGEN 4 -->
+            <a href="#foto4" class="tarjeta">
+                <img src="img/ppnoel.jpg" alt="Papá Noel">
+
+                <div class="informacion">
+                    <h3>Papá Noel</h3>
+                    <p>Un símbolo de ilusión y fantasía.</p>
+                </div>
+            </a>
+
+
+            <!-- IMAGEN 5 -->
+            <a href="#foto5" class="tarjeta">
+                <img src="img/nacimiento.jpg" alt="Nacimiento">
+
+                <div class="informacion">
+                    <h3>Nacimiento navideño</h3>
+                    <p>El verdadero significado de la Navidad.</p>
+                </div>
+            </a>
+
+
+            <!-- IMAGEN 6 -->
+            <a href="#foto6" class="tarjeta">
+                <img src="img/imagen.jpg" alt="Paisaje">
+
+                <div class="informacion">
+                    <h3>Paisaje navideño</h3>
+                    <p>La magia de una noche especial.</p>
+                </div>
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- LIGHTBOX 1 -->
+    <div id="foto1" class="lightbox">
+        <a href="#" class="fondo-cerrar"></a>
+
+        <div class="contenido-lightbox">
+            <a href="#" class="cerrar">VOLVER ✕</a>
+            <img src="img/arbol.jpg" alt="Árbol navideño">
+            <h2>Árbol de Navidad</h2>
+        </div>
+    </div>
+
+
+    <!-- LIGHTBOX 2 -->
+    <div id="foto2" class="lightbox">
+        <a href="#" class="fondo-cerrar"></a>
+
+        <div class="contenido-lightbox">
+            <a href="#" class="cerrar">VOLVER ✕</a>
+            <img src="img/decoracion.jpg" alt="Decoración navideña">
+            <h2>Decoración navideña</h2>
+        </div>
+    </div>
+
+
+    <!-- LIGHTBOX 3 -->
+    <div id="foto3" class="lightbox">
+        <a href="#" class="fondo-cerrar"></a>
+
+        <div class="contenido-lightbox">
+            <a href="#" class="cerrar">VOLVER ✕</a>
+            <img src="img/regalo.jpg" alt="Regalos">
+            <h2>Regalos especiales</h2>
+        </div>
+    </div>
+
+
+    <!-- LIGHTBOX 4 -->
+    <div id="foto4" class="lightbox">
+        <a href="#" class="fondo-cerrar"></a>
+
+        <div class="contenido-lightbox">
+            <a href="#" class="cerrar">VOLVER ✕</a>
+            <img src="img/ppnoel.jpg" alt="Papá Noel">
+            <h2>Papá Noel</h2>
+        </div>
+    </div>
+
+
+    <!-- LIGHTBOX 5 -->
+    <div id="foto5" class="lightbox">
+        <a href="#" class="fondo-cerrar"></a>
+
+        <div class="contenido-lightbox">
+            <a href="#" class="cerrar">VOLVER ✕</a>
+            <img src="img/nacimiento.jpg" alt="Nacimiento">
+            <h2>Nacimiento navideño</h2>
+        </div>
+    </div>
+
+
+    <!-- LIGHTBOX 6 -->
+    <div id="foto6" class="lightbox">
+        <a href="#" class="fondo-cerrar"></a>
+
+        <div class="contenido-lightbox">
+            <a href="#" class="cerrar">VOLVER ✕</a>
+            <img src="img/imagen.jpg" alt="Paisaje">
+            <h2>Paisaje navideño</h2>
+        </div>
+    </div>
+</body>
+	
+	
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+
+        <h2>Feliz Navidad</h2>
+        <p>Que la paz, el amor y la felicidad
+            estén presentes en cada hogar.</p>
+        <p class="derechos">
+            © 2026 CHRISTMAS GALLERY</p>
+
+    </footer>
+</html>

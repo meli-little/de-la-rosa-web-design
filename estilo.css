@@ -1,0 +1,244 @@
+
+/* =================================
+   DE LA ROSA WEB DESIGN
+   ESTILOS GENERALES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF9F7;
+    color: #55434A;
+}
+
+/* =================================
+   ENCABEZADO Y MENU
+================================= */
+
+header {
+    background-color: #FFFFFF;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: #A64D68;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #604751;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C46D88;
+    border-bottom: 2px solid #C46D88;
+    padding-bottom: 6px;
+}
+
+/* =================================
+   SECCION PRINCIPAL
+================================= */
+
+.inicio {
+    min-height: 520px;
+    background: linear-gradient(120deg, #F6DDE3, #F9EEE7, #EED9D1);
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+.contenido {
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: #A64D68;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.inicio h1 {
+    font-family: Georgia, serif;
+    color: #754858;
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #A64D68;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #78364D;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   SOBRE NOSOTROS
+================================= */
+
+.nosotros {
+    padding: 80px 12%;
+    text-align: center;
+    background-color: white;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #A64D68;
+    margin-bottom: 25px;
+}
+
+.nosotros p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    color: #76646A;
+}
+
+/* =================================
+   SERVICIOS
+================================= */
+
+.servicios {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #F8ECEA;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(166,77,104,0.15);
+}
+
+.tarjeta h3 {
+    color: #A64D68;
+    margin-bottom: 15px;
+    font-family: Georgia, serif;
+    font-size: 22px;
+}
+
+.tarjeta p {
+    color: #76646A;
+    line-height: 1.8;
+}
+
+/* =================================
+   PROYECTOS
+================================= */
+
+.proyectos {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.proyectos p {
+    line-height: 1.8;
+    color: #76646A;
+}
+
+/* =================================
+   CONTACTO
+================================= */
+
+.contacto {
+    padding: 75px 10%;
+    text-align: center;
+    background-color: #EED9D9;
+}
+
+.contacto p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* =================================
+   PIE DE PAGINA
+================================= */
+
+footer {
+    background-color: #754858;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* =================================
+   DISEÑO RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .inicio h1 {
+        font-size: 32px;
+    }
+
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+}

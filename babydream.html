@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda para Bebés</title>
+
+<style>
+
+/* Estilo de janella */
+     body {
+       font-family: Arial, sans-serif;
+       margin: 0;
+       background-color: #FFF5F7;
+       color: #444444;
+      }
+
+     header {
+       background-color: #FFFFFF;
+       padding: 10px 5%;
+       text-align: left;
+      }
+
+     header h1 {
+       margin: 0;
+       font-size: 35px;
+      }
+
+/* BARRA SUPERIOR */
+     .aviso {
+       background-color: #D98FA8;
+       color: white;
+       text-align: center;
+       padding: 10px;
+       font-size: 13px;
+      }
+
+/* LOGO */
+     .logo {
+       color: #C76B8A;
+       font-family: Georgia, serif;
+       font-size: 24px;
+       font-weight: bold;
+       display: flex;
+       align-items: center;
+      }
+
+     .logo img {
+       width: 150px;
+       height: 120px;
+       object-fit: contain;
+      }
+
+/* MENU */
+      nav {
+       background-color: #EBAFC2;
+      }
+
+      nav ul {
+       list-style: none;
+       display: flex;
+       justify-content: flex-end;
+       padding: 0;
+       margin: 0;
+     }
+
+      nav ul li a {
+       color: white;
+       text-decoration: none;
+       padding: 18px 25px;
+       display: block;
+     }
+
+      nav ul li a:hover {
+       background-color: #C76B8A;
+      }
+
+/* CONTENIDO */
+      main {
+       padding: 0;
+      }
+
+      section {
+       padding: 45px 5%;
+      }
+
+      section h2 {
+       text-align: center;
+       color: #C76B8A;
+       font-size: 28px;
+      }
+
+     .subtitulo {
+       text-align: center;
+       color: #888888;
+       margin-bottom: 30px;
+      }
+
+/* BANNER */
+     .banner {
+       width: 100%;
+       height: 480px;
+      }
+
+     .banner img {
+       width: 100%;
+       height: 100%;
+       object-fit: cover;
+      }
+
+/* CATEGORIAS */
+     .contenedor-categorias {
+       display: flex;
+       gap: 25px;
+       margin-bottom: 25px;
+      }
+
+      .categoria {
+       width: 50%;
+       background-color: #FFFFFF;
+       text-align: center;
+       padding: 15px;
+       border-radius: 12px;
+      }
+
+     .categoria img {
+       width: 100%;
+       height: 300px;
+       object-fit: cover;
+      }
+
+    .categoria h3 {
+       color: #C76B8A;
+      }
+
+/* PRODUCTOS */
+     .contenedor-productos {
+       display: flex;
+       gap: 20px;
+      }
+
+     .producto {
+       width: 33.33%;
+       background-color: white;
+       padding: 15px;
+       text-align: center;
+       border-radius: 12px;
+      }
+
+     .producto img {
+       width: 100%;
+       height: 300px;
+       object-fit: cover;
+      }
+
+     .producto h3 {
+       color: #C76B8A;
+      }
+
+     .precio {
+       color: #D98FA8;
+       font-size: 22px;
+       font-weight: bold;
+      }
+
+/* OFERTA */
+     .contenedor-oferta {
+       display: flex;
+       background-color: #EBAFC2;
+       color: white;
+       align-items: center;
+      }
+
+     .oferta-img {
+       width: 50%;
+     }
+
+     .oferta-img img {
+       width: 100%;
+       height: 350px;
+       object-fit: cover;
+      }
+
+     .oferta-texto {
+       width: 50%;
+       text-align: center;
+       padding: 25px;
+     }
+
+     .oferta-texto h2 {
+       color: white;
+       font-size: 32px;
+     }
+
+/* NOSOTROS */
+     .contenedor-nosotros {
+       display: flex;
+       align-items: center;
+       gap: 30px;
+       background-color: #FCE3EB;
+       padding: 25px;
+       border-radius: 12px;
+     }
+
+     .nosotros-texto {
+       width: 50%;
+       line-height: 1.8;
+     }
+
+     .nosotros-img {
+       width: 50%;
+     }
+
+     .nosotros-img img {
+       width: 100%;
+       height: 350px;
+       object-fit: cover;
+     }
+
+/* BENEFICIOS */
+   .contenedor-beneficios {
+       display: flex;
+       gap: 20px;
+      }
+
+   .beneficio {
+       width: 25%;
+       background-color: white;
+       padding: 20px;
+       text-align: center;
+       border-radius: 12px;
+      }
+
+   .beneficio h3 {
+       color: #C76B8A;
+      }
+
+
+/* CONTACTOS */
+    .contactos {
+       background-color: #FCE3EB;
+       text-align: center;
+       padding: 35px;
+       line-height: 1.8;
+       border-radius: 12px;
+     }
+
+/* PIE DE PAGINA */
+    footer {
+       background-color: #C76B8A;
+       color: white;
+       padding: 35px 5%;
+     }
+
+     .contenedor-footer {
+       display: flex;
+       gap: 30px;
+     }
+
+     .columna-footer {
+       width: 50%;
+     }
+
+     .columna-footer h3 {
+       color: #FFE5ED;
+     }
+
+     .derechos {
+       text-align: center;
+       padding-top: 20px;
+       margin-top: 25px;
+     }
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 700px) {
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contenedor-categorias,
+    .contenedor-productos,
+    .contenedor-beneficios,
+    .contenedor-testimonios,
+    .contenedor-nosotros,
+    .contenedor-oferta,
+    .contenedor-footer {
+        flex-direction: column;
+    }
+
+    .categoria,
+    .producto,
+    .beneficio,
+    .testimonio,
+    .nosotros-texto,
+    .nosotros-img,
+    .oferta-img,
+    .oferta-texto,
+    .columna-footer {
+        width: auto;
+    }
+
+    .banner {
+        height: 280px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BARRA SUPERIOR -->
+    <div class="aviso">
+           ¡Bienvenidos a Baby Dreams! Todo para consentir a tu bebé
+     </div>
+
+<!-- ENCABEZADO Y LOGO -->
+<header>
+    <div class="logo">
+        <img src="imagenes/baby-logo-vector.jpg" alt="Logo Baby Dreams">
+        <h1>BABY DREAMS</h1>
+    </div>
+</header>
+
+<!-- MENU -->
+<nav>
+    <ul>
+        <li><a href="#inicio">INICIO</a></li>
+        <li><a href="#categorias">CATEGORÍAS</a></li>
+        <li><a href="#productos">PRODUCTOS</a></li>
+        <li><a href="#nosotros">NOSOTROS</a></li>
+        <li><a href="#contactos">CONTACTOS</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<!-- BANNER -->
+<section id="inicio" style="padding: 0;">
+    <div class="banner">
+        <img src="imagenes/producto.jpg" alt="Productos para bebés">
+    </div>
+</section>
+
+<!-- CATEGORIAS -->
+<section id="categorias">
+
+    <h2>NUESTRAS CATEGORÍAS</h2>
+    <p class="subtitulo">Todo lo que tu pequeño necesita.</p>
+
+    <div class="contenedor-categorias">
+        <div class="categoria">
+            <img src="imagenes/ropadebb.jpg" alt="Ropa para bebés">
+            <h3>ROPA PARA BEBÉS</h3>
+            <p>Encuentra conjuntos, pijamas, vestidos y prendas cómodas para tu pequeño.</p>
+        </div>
+
+        <div class="categoria">
+            <img src="imagenes/peluchedebb.jpg" alt="Juguetes infantiles">
+            <h3>JUGUETES</h3>
+            <p>Juguetes suaves, didácticos y divertidos para acompañar su crecimiento.</p>
+        </div>
+
+    </div>
+
+    <div class="contenedor-categorias">
+
+        <div class="categoria">
+            <img src="imagenes/ropa2debb.jpg" alt="Accesorios para bebés">
+            <h3>ACCESORIOS</h3>
+            <p>Baberos, gorritos, medias, cobijas y accesorios especiales.</p>
+        </div>
+
+        <div class="categoria">
+            <img src="imagenes/producto para bb.jpg" alt="Productos de cuidado">
+            <h3>CUIDADO DEL BEBÉ</h3>
+            <p>Artículos de higiene, baño y cuidado diario para tu bebé.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+
+    <h2>PRODUCTOS DESTACADOS</h2>
+    <p class="subtitulo">Calidad, ternura y comodidad para los más pequeños.</p>
+
+    <div class="contenedor-productos">
+
+        <div class="producto">
+            <img src="imagenes/ropa3 de bebe.jpg" alt="Conjunto de ropa">
+            <h3>Conjunto de bebé</h3>
+            <p>Ropita suave y cómoda para acompañar cada aventura.</p>
+            <p class="precio">$15.00</p>
+        </div>
+
+        <div class="producto">
+            <img src="imagenes/peluche dos debb.jpg" alt="Osito de peluche">
+            <h3>Osito de peluche</h3>
+            <p>Un compañero tierno y suave para los momentos de juego.</p>
+            <p class="precio">$12.00</p>
+        </div>
+
+        <div class="producto">
+            <img src="imagenes/cobija.webp" alt="Cobija de bebé">
+            <h3>Cobija para bebé</h3>
+            <p>Suavidad y abrigo para que tu pequeño descanse cómodamente.</p>
+            <p class="precio">$18.00</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OFERTA -->
+<section style="padding: 0;">
+
+    <div class="contenedor-oferta">
+
+        <div class="oferta-img">
+            <img src="imagenes/articulos.jpg" alt="Artículos para bebés">
+        </div>
+
+        <div class="oferta-texto">
+            <h2>¡OFERTA ESPECIAL!</h2>
+            <p>Consiente a tu pequeño con nuestros productos favoritos.</p>
+            <h3>20% DE DESCUENTO</h3>
+            <p>En productos seleccionados.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+
+    <h2>ACERCA DE NOSOTROS</h2>
+
+    <div class="contenedor-nosotros">
+
+        <div class="nosotros-texto">
+
+            <h2>AMOR PARA LOS MÁS PEQUEÑOS</h2>
+
+            <p>En Baby Dreams somos una tienda dedicada a ofrecer productos especiales para los bebés.</p>
+
+            <p>Nuestro objetivo es brindar comodidad, ternura y calidad a través de prendas, juguetes y accesorios infantiles.</p>
+
+            <p>Seleccionamos cada producto pensando en las necesidades de los pequeños y la tranquilidad de sus familias.</p>
+
+            <p>Porque cada momento de su crecimiento merece algo especial.</p>
+
+        </div>
+
+        <div class="nosotros-img">
+            <img src="imagenes/familia.webp" alt="Familia con su bebé">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BENEFICIOS -->
+<section>
+
+    <h2>¿POR QUÉ ELEGIR BABY DREAMS?</h2>
+
+    <p class="subtitulo">Cuidamos cada detalle para ti y tu bebé.</p>
+
+    <div class="contenedor-beneficios">
+
+        <div class="beneficio">
+            <h3>CALIDAD</h3>
+            <p>Productos seleccionados para los más pequeños.</p>
+        </div>
+
+        <div class="beneficio">
+            <h3>COMODIDAD</h3>
+            <p>Prendas suaves y agradables para cada día.</p>
+        </div>
+
+        <div class="beneficio">
+            <h3>VARIEDAD</h3>
+            <p>Todo lo que necesitas en un solo lugar.</p>
+        </div>
+
+        <div class="beneficio">
+            <h3>ATENCIÓN</h3>
+            <p>Te ayudamos a encontrar lo mejor para tu bebé.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTOS -->
+<section id="contactos">
+    <div class="contactos">
+        <h2>CONTÁCTANOS</h2>
+        <p>Estamos felices de ayudarte a elegir lo mejor para tu bebé.</p>
+        <p><strong>Correo:</strong> babydreams@gmail.com</p>
+        <p><strong>Teléfono:</strong> 099 123 4567</p>
+        <p><strong>Dirección:</strong> Guayaquil - Ecuador</p>
+
+    </div>
+</section>
+</main>
+
+<!-- PIE DE PAGINA -->
+<footer>
+    <div class="contenedor-footer">
+
+        <div class="columna-footer">
+            <h3>INFORMACIÓN DE CONTACTO</h3>
+            <p>babydreams@gmail.com</p>
+            <p>099 123 4567</p>
+            <p>Guayaquil - Ecuador</p>
+            <p>Instagram | Facebook</p>
+        </div>
+    </div>
+
+    <div class="derechos">
+        <p>© 2026 Baby Dreams - Todos los derechos reservados.</p>
+        <p>Atención al público</p>
+        <p>Lunes a Viernes: 08:00 – 18:00</p>
+        <p>Sábado: 09:00 – 13:00</p>
+    </div>
+</footer>
+
+</body>
+</html>
+```

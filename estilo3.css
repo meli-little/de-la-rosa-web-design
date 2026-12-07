@@ -1,0 +1,369 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* ESTILOS GENERALES */
+body {
+    background-color: #FFF7F8;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BARRA SUPERIOR */
+.aviso {
+    background-color: #F8C8D8;
+    color: #713B50;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo {
+    color: #A83265;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 200px;
+    height: 70px;
+    object-fit: contain;
+}
+
+/* MENU */
+.menu {
+    text-align: center;
+}
+
+.menu a {
+    color: #593D49;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 14px;
+    padding: 8px;
+    transition: 0.3s;
+}
+
+/* EFECTO DEL MENU */
+.menu a:hover {
+    color: #E91E63;
+    background-color: #FCE4EC;
+    border-radius: 15px;
+}
+
+/* BANNER */
+.banner {
+    background-color: #F4C7D0;
+    display: flex;
+    align-items: center;
+    padding: 35px;
+    min-height: 300px;
+}
+
+.texto-banner {
+    width: 45%;
+    padding: 20px;
+    color: #553541;
+}
+
+.texto-banner h1 {
+    font-size: 38px;
+}
+
+.texto-banner p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.imagen-banner {
+    width: 55%;
+    text-align: center;
+}
+
+.imagen-banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+	border-radius: 20px;
+}
+
+/* TIPOS DE FLORES */
+.tipos {
+    background-color: #FCE8EE;
+    margin: 30px auto;
+    width: 85%;
+    padding: 25px;
+    text-align: center;
+}
+
+.lista-tipos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tipo {
+    width: 90px;
+    text-align: center;
+}
+
+.tipo img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.tipo p {
+    font-size: 12px;
+    color: #633D50;
+}
+
+/* EFECTO LIGHTBOX PARA FLORES */
+
+/* MINIATURAS */
+.tipo img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+.tipo img:hover {
+    transform: scale(1.15);
+    border-color: #793D58;
+}
+
+/* FONDO OSCURO */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* MOSTRAR IMAGEN */
+.lightbox:target {
+    display: flex;
+}
+
+/* IMAGEN AMPLIADA */
+.lightbox img {
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+    border: 5px solid #F5C5F7;
+    border-radius: 10px;
+}
+
+/* BOTON CERRAR */
+.cerrar {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    color: white;
+    font-size: 35px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1001;
+}
+
+/* FONDO PARA CERRAR */
+.fondo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+/* CATEGORIAS */
+.contenido {
+    width: 85%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.contenido h2 {
+    color: #793D58;
+    font-family: Georgia, serif;
+}
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: #F5D0DC;
+    width: 30%;
+    min-width: 190px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: #753A53;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.producto {
+    background-color: white;
+    width: 210px;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.producto img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.producto p {
+    color: #795466;
+}
+
+/* NOSOTROS */
+.nosotros {
+    background-color: #FCE8EE;
+    padding: 35px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.nosotros h2 {
+    color: #793D58;
+}
+
+/* VIDEO */
+.video {
+    text-align: center;
+    padding: 20px;
+}
+
+.video iframe {
+    width: 10%;
+    max-width: 200px;
+}
+
+
+/* =====================================
+   10. OFERTAS ESPECIALES
+===================================== */
+
+.seccion-oferta {
+    background-color:#FCE8EE;
+}
+
+.contenedor-oferta {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.oferta-imagen {
+    flex: 1;
+}
+
+.oferta-imagen img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.oferta-texto {
+    flex: 1;
+}
+
+.oferta-texto span {
+    font-size: 11px;
+    color: #793D58;
+    letter-spacing: 2px;
+}
+
+.oferta-texto h2 {
+    font-family: 'Playfair Display', serif;
+    color: #793D58;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.oferta-texto p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #793D58;
+}
+
+.oferta-texto h3 {
+    font-size: 27px;
+    color: #793D58;
+    margin: 18px 0 5px;
+}
+
+/* CONTACTO */
+.contacto {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.contacto h2 {
+    color: #793D58;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #A83265;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: white;
+    margin: 10px;
+}
